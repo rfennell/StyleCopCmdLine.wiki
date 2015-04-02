@@ -11,4 +11,10 @@ The core C# code is taken from the ALM Rangers TFS custom build activities proje
 * This project can be used from a [command prompt](Command Prompt)
 * Or using a [PowerShell script](PowerShell script)
 
-
+## Solution Structure
+The solution is made of the following projects
+* StyleCopWrapper - The main code, based on the TFS build activity 
+* StyleCopWrapper.Tests - Unit tests 
+* StyleCopCmdLine - The entry point EXE project, this is a separate project to the main code to allow the DLL to be loadable from a PowerShell script
+* MyCustomRules - A sample StyleCop custom rule DLL used in unit testing
+* PowerShellWrapper - A sample PowerShell script
