@@ -8,8 +8,8 @@ The initial design plan had been to do all the work in PowerShell but it was far
 The core C# code is taken from the ALM Rangers TFS custom build activities project, with the Windows Workflow logic removed. See https://github.com/tfsbuildextensions/CustomActivities for the original project.
 
 ## Usage
-* This project can be used from a [command prompt](Command Prompt)
-* Or using a [PowerShell script](PowerShell script)
+* This project can be used from a (command prompt)[Command Prompt]
+* Or using a (PowerShell script)[PowerShell script]
 
 ## Solution Structure
 The solution is made of the following projects
