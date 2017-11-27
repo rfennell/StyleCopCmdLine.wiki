@@ -1,9 +1,9 @@
 
 
 # StyleCopCmdLine
-StyleCopCmdLine is wrapper project to make it possible to easily call StyleCop from a command prompt or a PowerShell script. It has been built again [StyleCop 4.7](http://stylecop.codeplex.com/)
+StyleCopCmdLine is wrapper project to make it possible to easily call StyleCop from a command prompt or a PowerShell script. It has been built against a variety of versions of StyleCop including [StyleCop 4.7](http://stylecop.codeplex.com/). The last release is against Style 5.0
 
-The initial plan had been to do all the work in PowerShell but it was far easier to do the async event handling in C# and just provide a wrapper class.
+The initial design plan had been to do all the work in PowerShell but it was far easier to do the async event handling in C# and just provide a wrapper class to allow consumption from anything that can use a .NET library.
 
 The core C# code is taken from the ALM Rangers TFS custom build activities project, with the Windows Workflow logic removed. See https://github.com/tfsbuildextensions/CustomActivities for the original project.
 
